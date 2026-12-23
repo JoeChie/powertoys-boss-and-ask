@@ -9,7 +9,7 @@ if (Get-Process -Name PowerToys.PowerLauncher -ErrorAction SilentlyContinue) {
 }
 $source=Join-Path $PSScriptRoot 'plugins'
 $destRoot=Join-Path $env:LOCALAPPDATA 'Microsoft\PowerToys\PowerToys Run\Plugins'
-$backupRoot=Join-Path $env:LOCALAPPDATA ('PowerToysCommunity\Backups\v2-'+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
+$backupRoot=Join-Path $env:LOCALAPPDATA ('PowerToysCommunity\Backups\v0.2-'+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
 $legacy=@('BossCodex','BossTelegram','BossPhoneLink','BossDeepSeek')
 if ('Boss' -in $Components) {
     foreach ($name in $legacy) {

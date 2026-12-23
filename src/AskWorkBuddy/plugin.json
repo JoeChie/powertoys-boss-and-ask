@@ -4,7 +4,7 @@
   "IsGlobal": true,
   "Name": "Ask WorkBuddy",
   "Author": "JoeChie",
-  "Version": "2.0.0",
+  "Version": "0.2.0",
   "Language": "csharp",
   "ExecuteFileName": "AskWorkBuddy.dll",
   "IcoPathLight": "icon.png",

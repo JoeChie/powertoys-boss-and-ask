@@ -4,7 +4,7 @@ $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 & (Join-Path $PSScriptRoot 'Build.ps1') -PowerToysPath $PowerToysPath
 & (Join-Path $root 'scripts\Build.ps1') -PowerToysPath $PowerToysPath
-$stage=if($StagingPath){$StagingPath}else{Join-Path $PSScriptRoot 'staging\PowerToys-Boss-Ask-2.0.0'}
+$stage=if($StagingPath){$StagingPath}else{Join-Path $PSScriptRoot 'staging\PowerToys-Boss-Ask-0.2.0'}
 $release=Join-Path $PSScriptRoot 'release'
 if (Test-Path -LiteralPath $stage) { throw 'Staging already exists; use a fresh staging directory.' }
 New-Item -ItemType Directory -Path (Join-Path $stage 'plugins') -Force | Out-Null
@@ -27,10 +27,10 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Install.ps1') -Destination $sta
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Install-KeyboardMappings.ps1') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'keyboard-manager.selected.json') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $root 'LICENSE') -Destination $stage
-Copy-Item -LiteralPath (Join-Path $root 'docs\v2-install.zh-CN.md') -Destination (Join-Path $stage 'README.zh-CN.md')
-Copy-Item -LiteralPath (Join-Path $root 'docs\v2-install.en.md') -Destination (Join-Path $stage 'README.md')
+Copy-Item -LiteralPath (Join-Path $root 'docs\v0.2-install.zh-CN.md') -Destination (Join-Path $stage 'README.zh-CN.md')
+Copy-Item -LiteralPath (Join-Path $root 'docs\v0.2-install.en.md') -Destination (Join-Path $stage 'README.md')
 New-Item -ItemType Directory -Path $release -Force | Out-Null
-$zip=Join-Path $release 'PowerToys-Boss-Ask-2.0.0-win-x64.zip'
+$zip=Join-Path $release 'PowerToys-Boss-Ask-0.2.0-win-x64.zip'
 if (Test-Path -LiteralPath $zip) { throw 'Release archive already exists.' }
 Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zip -CompressionLevel Optimal
 ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()+'  '+[IO.Path]::GetFileName($zip)) | Set-Content -LiteralPath (Join-Path $release 'SHA256SUMS.txt') -Encoding ascii

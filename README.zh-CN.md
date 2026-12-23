@@ -1,6 +1,6 @@
-# PowerToys Boss & Ask 2.0
+# PowerToys Boss & Ask 0.2
 
-[English](README.md) · [中文安装与更新说明](docs/v2-install.zh-CN.md) · [下载 2.0](https://github.com/JoeChie/powertoys-boss-and-ask/releases/tag/v2.0.0)
+[English](README.md) · [中文安装与更新说明](docs/v0.2-install.zh-CN.md) · [下载 0.2](https://github.com/JoeChie/powertoys-boss-and-ask/releases/tag/v0.2.0)
 
 面向 Windows 的 PowerToys Run 社区扩展。综合 Boss 管理应用热键、窗口、音量和日语输入。独立 Ask 插件将问题填入 Codex 或 WorkBuddy 草稿，由你确认发送。
 
@@ -13,7 +13,7 @@
 | 输入 | 日语平假名；可选小组件后台清理 |
 | 提问 | Alt+Space 输入问题，选择问问 Codex / WorkBuddy，关键词 gpt / wb |
 
-从 Release 下载 ZIP 和校验文件。安装和旧版升级步骤见 [中文说明](docs/v2-install.zh-CN.md)。
+从 Release 下载 ZIP 和校验文件。安装和旧版升级步骤见 [中文说明](docs/v0.2-install.zh-CN.md)。
 
 源码位于 [suite](suite/Build.ps1) 和 [src](src/)。旧版独立 Boss 与问问 DeepSeek 源码仍保留供研究，使用综合 Boss 时请勿同时启用旧版 Boss。历史说明见 [0.1 中文说明](docs/README-v0.1.zh-CN.md)。
 

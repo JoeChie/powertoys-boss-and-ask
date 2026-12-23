@@ -1,6 +1,6 @@
-# PowerToys Boss & Ask 2.0
+# PowerToys Boss & Ask 0.2
 
-[English installation guide](docs/v2-install.en.md) · [中文安装与更新说明](docs/v2-install.zh-CN.md) · [Download 2.0](https://github.com/JoeChie/powertoys-boss-and-ask/releases/tag/v2.0.0)
+[English installation guide](docs/v0.2-install.en.md) · [中文安装与更新说明](docs/v0.2-install.zh-CN.md) · [Download 0.2](https://github.com/JoeChie/powertoys-boss-and-ask/releases/tag/v0.2.0)
 
 A Windows PowerToys Run community plugin suite. The integrated Boss plugin manages application shortcuts, window actions, volume and Japanese input. Separate Ask plugins prepare drafts in Codex and WorkBuddy. Nothing is sent automatically.
 
