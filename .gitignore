@@ -12,3 +12,6 @@ draft-backups/
 .vs/
 bin/
 obj/
+/suite/out/
+/suite/staging/
+/suite/release/

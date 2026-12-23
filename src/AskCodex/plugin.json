@@ -4,7 +4,7 @@
   "IsGlobal": true,
   "Name": "Ask Codex",
   "Author": "JoeChie",
-  "Version": "0.1.0",
+  "Version": "2.0.0",
   "Language": "csharp",
   "ExecuteFileName": "AskCodex.dll",
   "IcoPathLight": "icon.png",

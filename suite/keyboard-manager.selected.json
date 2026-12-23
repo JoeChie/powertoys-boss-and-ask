@@ -1,0 +1,48 @@
+{
+  "remapKeys": {
+    "inProcess": []
+  },
+  "remapKeysToText": {
+    "inProcess": []
+  },
+  "remapShortcuts": {
+    "global": [
+      {
+        "exactMatch": true,
+        "originalKeys": "162;192",
+        "operationType": 0,
+        "newRemapKeys": "164;27"
+      },
+      {
+        "exactMatch": true,
+        "originalKeys": "162;16;192",
+        "operationType": 0,
+        "newRemapKeys": "164;16;27"
+      },
+      {
+        "exactMatch": true,
+        "originalKeys": "91;81",
+        "operationType": 0,
+        "newRemapKeys": "91;78"
+      },
+      {
+        "exactMatch": true,
+        "originalKeys": "162;164;192",
+        "operationType": 0,
+        "newRemapKeys": "162;164;54"
+      }
+    ],
+    "appSpecific": [
+      {
+        "originalKeys": "16;32",
+        "newRemapKeys": "33",
+        "targetApp": "firefox.exe",
+        "exactMatch": true
+      }
+    ]
+  },
+  "remapShortcutsToText": {
+    "global": [],
+    "appSpecific": []
+  }
+}
